@@ -34,7 +34,7 @@ atau
 
 > npm run export
 6. Maka akan tercipta folder out di root folder aplikasi Anda
-7. Install serve sebagai web sederhana pada komputer Anda jika belum ada
+7. Install serve sebagai web server sederhana pada komputer Anda jika belum ada
 > npm install -g serve
 8. Jalankan aplikasi Anda dengan perintah berikut
 > serve -s out
