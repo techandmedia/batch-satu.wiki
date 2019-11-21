@@ -15,7 +15,7 @@ exportPathMap: function() {
 }
 ```
 3. Sesuaikan masing-masing path dengan kebutuhan
-4. Perhatikan 2 script berikut di pacakage.json
+4. Perhatikan 2 script berikut di package.json
 ```json
 {
   "scripts": {
